@@ -185,6 +185,10 @@ Explore the most popular open-source API gateways, developer portals, specificat
     *License: Apache-2.0* | ⭐ **170+ Stars**  
     Feature-rich Kubernetes-native ingress controller and API gateway built on Envoy Proxy. Supports legacy microservices, gRPC, GraphQL, and serverless functions with zero configuration drift.
 
+29. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    *License: MIT* | ⭐ **50 Stars**  
+    Self-hosted AI API gateway and token relay written in Go (Kratos) and React. Provides OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🛠️ Architectural Recipes for Custom Stacks
